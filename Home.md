@@ -1,3 +1,3 @@
 # Documentation
 
-**it will be added a bit later**
+ * [Examples](https://github.com/PandaHugMonster/php-simputils/wiki/Examples)
